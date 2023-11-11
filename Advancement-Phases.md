@@ -1,4 +1,3 @@
-# Advancement
 Each turn consists of the player turn and three advancement phases, where the map develops. Each of those phases consists of multiple advancement steps, which occur approximately every 0.25 seconds. This time increases when the game needs more time to process what happens during an advancement step, which is most noticeable in the villager phase when there are lots of villagers.
 
 # Phase 1: Druids & Treants
