@@ -1,2 +1,4 @@
 # Welcome to the ForstForward wiki!
-this will contain stuff soon
+Check out these pages to find out more about how this game works:
+## 
+## 
