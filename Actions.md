@@ -64,7 +64,15 @@ The rain duration is shown with the water droplet and will have a blue shadow if
 During rain, the number of growth stages is increased by 1. If no growth boost is active and it's raining, the number of growth stages (with the leaf on the right side of the screen) will have a blue shadow.
 
 # Summon Lightning
-This action
+This action allows the player to make lightning strike the map. A lightning strike affects a 3x3 area and must hit at least one build site or house to be able to be placed. Houses and build sites in the corners of this area will lose 5 building progress, all other houses and build sites in this area will be destroyed - turned into plains.
+
+The weight of this action equals [3 + number of lightning strikes].
+
+The number of lightning strikes equals the lesser of [2 + (rain duration / 3)], rounded down, and [number of villagers / 9], rounded down. This way, the more rain duration is left, the more lightning strikes can occur, as long as the village is large enough.
+
+This action can only occur when the number of lightning strikes is at least 1.
+
+If the number of lightning strikes is less than [number of villagers / 9], rounded down, this action will also include a rain action, increasing the rain duration by [3 + (current round / 15)]. This way, the rain duration can be gradually increased to approach the point where the number of lightning strikes becomes [number of villagers / 9], rounded down.
 
 # Beer
 This action increases the beer level. The beer level is the number shown on the right side of the screen with the purple blob and will have a purple shadow when exceeding 0. The beer level is subtracted from the villagers number of actions at the start of their advancement phase.
