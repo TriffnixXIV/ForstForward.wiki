@@ -17,4 +17,5 @@ After all phases are done, the following things happen:
 * rain duration is decreased by 1
 * beer level is halved and rounded down
 * growth boost is halved and rounded down
+
 Then, it's the players turn again.
