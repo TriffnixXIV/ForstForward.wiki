@@ -12,7 +12,7 @@ The number of advancement steps starts at 1. If it's raining, it is increased by
 # Phase 3: Villagers
 In this phase, villagers perform their actions. In each advancement step, they will use one or more of their actions to act. As soon as all villagers have used up all their actions, this phase concludes.
 
-# End of advancement
+# End of advancement / end of round
 After all phases are done, the following things happen:
 * rain duration is decreased by 1
 * beer level is halved and rounded down
