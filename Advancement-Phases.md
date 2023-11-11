@@ -7,6 +7,7 @@ If there are no druids or treants, this phase is skipped.
 
 # Phase 2: Growth
 In this phase, the forest grows. In each advancement step, every forest tile tries to grow each adjacent tile by one tree (the tiles need to share an edge, a corner does not suffice). This way, houses can be destroyed, building progress can be undone, plains can turn into collections of trees, and collections of trees grow or turn into forests. If a tile, for example, has 3 trees and 3 adjacent forests, it will have 6 trees after one advancement step, then 9 after the next (if there are still 3 forests adjacent to the tile).
+
 The number of advancement steps starts at 1. If it's raining, it is increased by 1. Then, the growth boost is added, which can be increased by the player using the "growth +x" action. The resulting number is shown with the leaf on the right side on the screen. If the number is increased by growth boost, the number has a green shadow, otherwise, if it's raining, the number has a blue shadow.
 
 # Phase 3: Villagers
