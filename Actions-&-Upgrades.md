@@ -35,7 +35,7 @@ This action allows the player to place a druid on the map. A druid can only be s
 described soon
 
 # Growth
-This action increases the growth boost, which is added to the number of (growth steps)[https://github.com/TriffnixXIV/ForstForward/wiki/Advancement-Phases#phase-2-growth].
+This action increases the growth boost, which is added to the number of [growth steps](https://github.com/TriffnixXIV/ForstForward/wiki/Advancement-Phases#phase-2-growth).
 
 At the end of each round, the growth boost is halved and rounded down.
 
