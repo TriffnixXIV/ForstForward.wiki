@@ -1,14 +1,19 @@
-Actions are how the player interacts with the map. At the start of each turn, the player will be given two actions to choose one from. After the player has performed the action to it's end, their turn ends and the advancement phases begin.
+Actions are how the player influences the game. At the start of each turn, the player will be given two actions to choose one from. After the player has performed the action to its end, their turn ends and the advancement phases begin.
+
+If any crystals are fully grown at the start of the players turn, these crystals are converted into upgrades that improve an action or creature for the rest of the run. For each fully grown crystal, the player will be given two upgrades to choose one from. The code for upgrade generation can be found [here](https://github.com/TriffnixXIV/ForstForward/blob/main/Source/Code/UpgradeFactory.gd)
 
 # Action Generation
-The actions the player can choose from are randomly selected one after another from a pool of possible actions. This pool of actions is generated based on the state of the map and the current round. As the game progresses, actions become more and more potent. Once an action is selected, it is removed from the pool. This way, the options are always distinct.
+The actions the player can choose from are randomly selected one after another from a pool of possible actions. This pool of actions is generated based on the state of the map and upgrades. Once an action is selected, it is removed from the pool for this turn. This way, the options are always distinct.
 
 The chance of an action being selected is dependent on a weight that is generated for each action individually. The higher the weight, the higher the chances. To be precise, the chance of this action being selected equals the actions weight divided by the sum of all actions weights. If the weight is 0 or less, the action will not occur in the pool.
 
-# Spawn Treant
-This action allows the player to place a treant on the map. A treant can only be spawned in a spot where all tiles beneath it would be forests. If no such spot exists, this action will not occur.
+When an upgrade applies to an action, the weight of that action increases by 1. Usually, actions start with a weight of 3.
 
-The weight of this action is equal to [(amount of villagers / 15) - amount of treants - 3], rounded down. For example, if there is no treant on the map and 60 villagers, the weight is 1 [= 4 - 0 - 3]. If there are 240 villagers and there are 3 treants, the weight is 10 [= 16 - 3 - 3].
+# Spawn Treant
+This action allows the player to place a treant on the map. A treant can only be spawned in a spot where all tiles beneath it would be forests - a 2x2 forest. If no such spot exists, this action will not occur.
+
+## Upgrades
+
 
 # Spawn Druid
 This action allows the player to place a druid on the map. A druid can only be spawned on a forest tile. If no such tile exists, this action will not occur.
